@@ -1,4 +1,4 @@
-#convert Tuple into List 
+#Rewriting the entire tuple as Tuple is immutable 
 fruits = ("apple" , "pineapple", "mango")
-list = list(fruits)
-print(list)
+fruits = ("lichi" , "avacado" , "guava")
+print(fruits)
