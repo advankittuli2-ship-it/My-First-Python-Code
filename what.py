@@ -1,4 +1,9 @@
-#Rewriting the entire tuple as Tuple is immutable 
-fruits = ("apple" , "pineapple", "mango")
-fruits = ("lichi" , "avacado" , "guava")
-print(fruits)
+#Writing over a Tuple 
+fruits  = ( "mango" , "lichi" , "guava")
+print("original fruits:")
+for num in fruits:
+    print(num)
+fruits = ("organge" , "papaya" , "banana")
+print("fruits:")
+for num in fruits:
+    print(num)
