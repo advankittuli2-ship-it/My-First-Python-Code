@@ -1,9 +1,10 @@
-#Writing over a Tuple 
-fruits  = ( "mango" , "lichi" , "guava")
-print("original fruits:")
-for num in fruits:
+# Rewriting a Tuple 
+buffet = ("ice cream" , "dal makhni" , "tandoori roti" , "sarso ka saag" , "chole bhature")
+print("Buffet:")
+for num in buffet:
     print(num)
-fruits = ("organge" , "papaya" , "banana")
-print("fruits:")
-for num in fruits:
+
+buffet = ("ice cream" , "dal makhni" , "tandoori roti" , "mutton keema" , "chicken biryani")
+print("\nRevised Buffet:")
+for num in buffet:
     print(num)
