@@ -1,23 +1,13 @@
-# Many Conditional Tests Series 
+# Tests for equality and inequality with strings 
 car = "maruti"
-print('Is car == maruti? I predict True')
-print(car == "maruti")
-print("\nIs car == 'audi'. I predict false")
-print(car =="audi")
-print("\nIs car != 'ferarri'. I predict True")
-print(car != "feraari")
-print("\nIs car != 'maruti'. I predict False")
-print(car != "maruti")
-print("\n Is car != 'audi' and car = 'maruti'. I predict True")
-print(car != "audi" and car == "maruti")
-print("\n Is car != 'feraari' and car != 'maruti'. I predict false")
-print(car != "feraari" and car != "maruti")
-print("\n Is car == 'maruti' or car == 'feraari'. I predict True")
-print(car == "maruti" or car == "feraari")
-print("\n Is car == 'maruti' and car == 'feraari', I predict False")
-print(car == "maruti" and car == "feraari")
-print("\n Is car == 'maruti' and car != 'feraari'. I predict True")
-print("\n Is 'maruti' in car. I predict True")
-print("maruti" in car)
-print("\n Is 'audi' in car. I predict False")
-print("audi" in car)
+print("Is car == 'maruti'? I predict True")
+print("maruti" == "maruti")
+
+print("\nIs car == 'audi? I predict False")
+print("maurti" == "audi")
+
+print("\nIs car != 'audi? I predict True")
+print("maurti" != "audi")
+
+print("\nIs car != 'maruti'? I predict False")
+print("maurti" != "maurti")
