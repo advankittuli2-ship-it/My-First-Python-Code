@@ -1,13 +1,7 @@
-# Tests for equality and inequality with strings 
+#Tests using lower() method
 car = "maruti"
-print("Is car == 'maruti'? I predict True")
-print("maruti" == "maruti")
+print("Is 'MarutI'.lower() == 'maruti? I predict True")
+print("MarutI".lower() == "maurti")
 
-print("\nIs car == 'audi? I predict False")
-print("maurti" == "audi")
-
-print("\nIs car != 'audi? I predict True")
-print("maurti" != "audi")
-
-print("\nIs car != 'maruti'? I predict False")
-print("maurti" != "maurti")
+print("\nIs 'MarutI'.lower( == 'audi'? I predict False")
+print("MarutI".lower() == "audi")
