@@ -1,8 +1,8 @@
-visitors_ages = [23, 45, 9, 75 , 4, 34, 89, 12, 8]
-for num in visitors_ages:
-    if num <= 10:
-        print("Kid, Your entry is free")
-    elif num <= 40:
-        print("Dear Adult, your entry is Rs.1000/-")
+childrens_class = [3, 4,1,6,10,8,9,5]
+for num in childrens_class:
+    if num < 5:
+        print("You will wear track suit")
+    elif num > 5:
+        print("you will wear hoodie")
     else:
-        print("Old person, your entry is Rs.5000/-")
+        print("Pay double the fees")
