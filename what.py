@@ -6,8 +6,7 @@ elif age <= 18:
 elif age <= 65:
     ticket_price = 100
 
-elif age > 65:
-    ticket_price = 20
+else: ticket_price = 20
 
 print(f"You admission fees is {ticket_price} ")
         
