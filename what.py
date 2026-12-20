@@ -1,3 +1,4 @@
+#Fruits - if statements
 fruits = ["banana" , "mango", "apple"]
 
 if "banana" in fruits:
