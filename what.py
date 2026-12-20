@@ -1,4 +1,4 @@
-alien_colour = "red"
+alien_colour = "green"
 if alien_colour == "green":
     print("Player has earned 5 points")
 else:
