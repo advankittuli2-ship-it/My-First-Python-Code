@@ -1,13 +1,13 @@
-#Fruits - if statements
-fruits = ["banana" , "mango", "apple"]
+students_in_school = ["ram" , "shyam", "mohit" , "raghav" , "saurav" , "sachin"]
 
-if "banana" in fruits:
-    print("I really like Bnanana")
-if "mango" in fruits:
-    print("I really like Mango")
-if "apple" in fruits:
-    print("I really like Apple")
-if "peach" not in fruits:
-    print("I don't like Peach")
-if "lichi" not in fruits:
-    print("I don't like Lichi")
+if students_in_school:
+    for student in students_in_school:
+        if student == "ram":
+            print("Sorry, Ram is not present today")
+        else:
+            print(f"{student} has reached school")
+    print("\nAttendence completed")
+else: 
+    print("No student has rached school today")
+
+            
