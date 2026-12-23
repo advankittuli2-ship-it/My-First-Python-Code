@@ -1,13 +1,11 @@
-students_in_school = ["ram" , "shyam", "mohit" , "raghav" , "saurav" , "sachin"]
+#using multiple lists
+avalaible_burgers = ["chicken burger", "mutton burger" ,"fish burger"] 
 
-if students_in_school:
-    for student in students_in_school:
-        if student == "ram":
-            print("Sorry, Ram is not present today")
-        else:
-            print(f"{student} has reached school")
-    print("\nAttendence completed")
-else: 
-    print("No student has rached school today")
+requested_burgers = ["chicken burger" , "mutton burger", "veg burger"]
 
-            
+for requested_burger in requested_burgers:
+    if requested_burger in avalaible_burgers:
+        print(f"{requested_burger} is given to customer")
+    else:
+        print(f"Sorry, {requested_burger} is not avalible tooday but we have other exciting options")
+print("\n finished delivering burgers to the customer")
